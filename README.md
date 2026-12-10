@@ -6,7 +6,7 @@
 
 A one-breath excuse for a printer that chooses the worst possible moment to stop cooperating.
 
-> Two minutes before the deadline, the printer didn't die—it unionized, demanded weekends and toner, and held my 47-page report hostage.
+> Two minutes before the deadline, the printer read my 47-page report, printed 'Needs work,' and refused to be associated with it.
 
 Run it with:
 
